@@ -6,12 +6,12 @@ Solutions to the SEP (Systems Engineering Position) technical assessment for an 
 
 | Question | Topic | File |
 |---|---|---|
-| Q1 | Payload computer recommendation (COTS) | docs/Systems Engg Answers.pdf |
+| Q1 | Payload computer recommendation (COTS) | Systems Engg Answers.pdf |
 | Q2 | Ground station pass analysis | q2.py |
 | Q3 | Link budget, BER, PER, data budget | q3.py |
-| Q4 | SWOT analysis of payload computer candidates | docs/Systems Engg Answers.pdf |
-| Q5 | UML use cases and sequence diagrams | docs/Systems Engg Answers.pdf |
-| Q6 | Daily operations sequence (~15 orbits) | docs/Systems Engg Answers.pdf |
+| Q4 | SWOT analysis of payload computer candidates | Systems Engg Answers.pdf |
+| Q5 | UML use cases and sequence diagrams | Systems Engg Answers.pdf |
+| Q6 | Daily operations sequence (~15 orbits) | Systems Engg Answers.pdf |
 | Q7 | Power budget | q7.py |
 
 ## Running the code
@@ -66,6 +66,5 @@ python3 q7.py
 
 ## Notes
 
-- UML diagrams in Q5 are written in PlantUML notation and can be rendered at plantuml.com
 - All numerical results are derived from first principles using only numpy
 - Q6 concludes that imaging duty cycle is data-budget limited (45.9 min/day available) rather than geometry limited (~75-120 min/day visible over Europe)
